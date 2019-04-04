@@ -1,4 +1,4 @@
-===============================================================================
+
  openSeaChest_LogParser - Seagate drive utilities
  Copyright (c) 2014-2019 Seagate Technology LLC and/or its Affiliates, All Rights Reserved
  openSeaChest_LogParser Version: 1.0.1
@@ -168,12 +168,12 @@ Write Log Page
 General Usage Hints
 ===================
 
-============================
+
 openSeaChest Version History
 ============================
 v0.1.1  07-Dec-2018 Initial release.
 
-===========================================
+
 About openSeaChest Command Line Diagnostics
 ===========================================
 Seagate offers both graphical user interface (GUI) and command line interface
