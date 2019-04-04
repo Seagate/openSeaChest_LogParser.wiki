@@ -136,7 +136,7 @@ Return codes
 
 
 Tool Usage Hints
-
+================
 
 SCSI Log Pages  List
 --------------------
@@ -166,7 +166,7 @@ Write Log Page
 
 
 General Usage Hints
-
+===================
 
 ============================
 openSeaChest Version History
