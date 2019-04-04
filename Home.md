@@ -164,9 +164,9 @@ Utilization     (coming soon)
 Verify Log Page
 Write Log Page
 
-===================
+
 General Usage Hints
-===================
+
 
 ============================
 openSeaChest Version History
