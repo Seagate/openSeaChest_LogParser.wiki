@@ -134,9 +134,9 @@ Return codes
         13      Not Valid for this parser
         Anything else = unknown error
 
-================
+
 Tool Usage Hints
-================
+
 
 SCSI Log Pages  List
 --------------------
