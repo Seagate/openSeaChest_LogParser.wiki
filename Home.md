@@ -1,8 +1,8 @@
 
  openSeaChest_LogParser - Seagate drive utilities
- Copyright (c) 2014-2019 Seagate Technology LLC and/or its Affiliates, All Rights Reserved
- openSeaChest_LogParser Version: 1.0.1
- Build Date: April 03 2019
+ Copyright (c) 2014-2026 Seagate Technology LLC and/or its Affiliates, All Rights Reserved
+ openSeaChest_LogParser Version: 1.5.5
+ Build Date: April 03 2024
 ===============================================================================
 Welcome to the openSeaChest open source project!
 
@@ -35,16 +35,15 @@ Device Statistics Log           --deviceStatisticsLog   deviceStatisticsLog     
 Field Accessible Reliability
 Metrics Log                     --farm                  farmLog                 <serialnumber>_FARM_<date and time>.bin
 Identify Device Data Log        --identifyDataLog       IDDataLog               <serialnumber>_Identify_Device_Data_Log_<date and time>.bin
-SCT Temperature Log            ????                     sctTempLog              ????
-Power Condition Log            ????                     powerConditionLog       ????
-NCQ Command Error Log          ????                     ncqErrorLog             ????
-????                           ????                     identify                ????
-????                           ????                     extSelfTestLog          ????
-????                           ????                     scsiLogPages            ????
+SCT Temperature Log             --sctTempLog            sctTempLog              <serialnumber>_sct_temp_log_<date and time>.bin
+Power Condition Log             --powerConditionLog     powerConditionLog       <serialnumber>_power_condition_<date and time>.bin
+NCQ Command Error Log           --ncqErrorLog           ncqErrorLog             <serialnumber>_ncq_error_log_<date and time>.bin
+scsi Log Page                   --sasLogPage            sas Log page            <serialnumber>_GENERIC_LOG_#_<date and time>.bin
+SMART Directory                 --smartDirLog           SMART log Page          <serialnumber>_GENERIC_LOG_0_<date and time>.bin
 
 SATA Only:
 SMART Extended Comprehensive
-   Error Log                    ????                    extCompErrorLog         <serialnumber>_SMART_Ext_Comp_Error_Log_<date and time>.bin
+   Error Log                    --commonErrorLog        extCompErrorLog         <serialnumber>_SMART_Ext_Comp_Error_Log_<date and time>.bin
 
 
 Usage
